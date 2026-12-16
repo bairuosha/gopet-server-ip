@@ -1,1 +1,3 @@
-0
+26121614
+https://github.com/bairuosha/gopet-server-ip/releases/latest/download/GoPet.jar
+Bản mới: đồ hoạ gốc x1, giữ font chữ mới. Trong J2ME Loader nên đặt độ phân giải 320x320.
